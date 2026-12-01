@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "translations.js" as Tr
 
 PluginComponent {
@@ -289,7 +290,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.profileIcon(root.telemetry.profile)
                 color: Theme.primary
                 size: root.iconSize
@@ -310,7 +311,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 name: root.profileIcon(root.telemetry.profile)
                 color: Theme.primary
                 size: root.iconSize
@@ -374,7 +375,7 @@ PluginComponent {
 
                             Row {
                                 spacing: Theme.spacingXS
-                                DankIcon {
+                                DIcon {
                                     name: "memory"
                                     size: Theme.iconSizeSmall
                                     color: Theme.primary
@@ -390,7 +391,7 @@ PluginComponent {
 
                             Row {
                                 spacing: Theme.spacingXS
-                                DankIcon {
+                                DIcon {
                                     name: "auto_awesome_mosaic"
                                     size: Theme.iconSizeSmall
                                     color: Theme.secondary
@@ -442,7 +443,7 @@ PluginComponent {
                             width: parent.width
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "warning"
                                 size: Theme.iconSizeSmall
                                 color: Theme.warning
@@ -551,14 +552,14 @@ PluginComponent {
                         font.weight: Font.Medium
                         color: Theme.surfaceText
                     }
-                    DankToggle {
+                    DToggle {
                         width: parent.width
                         visible: root.hasNs
                         text: root.tr("Limit charge to 80%")
                         checked: root.telemetry.battLimiter === 1
                         onToggled: on => root.setBatteryLimit(on)
                     }
-                    DankDropdown {
+                    DDropdown {
                         width: parent.width
                         visible: root.hasNs
                         text: root.tr("USB charging")
@@ -608,7 +609,7 @@ PluginComponent {
                         }
                         Row {
                             spacing: Theme.spacingS
-                            DankButton {
+                            DButton {
                                 text: root.tr("Confirm")
                                 backgroundColor: Theme.error
                                 textColor: "#FFFFFF"
@@ -617,7 +618,7 @@ PluginComponent {
                                     panel.pendingGpu = "";
                                 }
                             }
-                            DankButton {
+                            DButton {
                                 text: root.tr("Cancel")
                                 backgroundColor: Theme.surfaceContainerHigh
                                 textColor: Theme.surfaceText

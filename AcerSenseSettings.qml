@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "translations.js" as Tr
 
 FocusScope {
@@ -58,7 +59,7 @@ FocusScope {
                 font.pixelSize: Theme.fontSizeMedium
                 color: Theme.surfaceText
             }
-            DankButtonGroup {
+            DButtonGroup {
                 width: parent.width
                 model: ["English", "Português", "Español"]
                 currentIndex: root.langKeys.indexOf(root.language)
@@ -80,7 +81,7 @@ FocusScope {
                 font.pixelSize: Theme.fontSizeMedium
                 color: Theme.surfaceText
             }
-            DankButtonGroup {
+            DButtonGroup {
                 width: parent.width
                 model: [root.tr("Nothing"), root.tr("CPU temp"), "Fan RPM"]
                 currentIndex: root.pillKeys.indexOf(root.pillContent)
@@ -109,7 +110,7 @@ FocusScope {
                 font.pixelSize: Theme.fontSizeMedium
                 color: Theme.surfaceText
             }
-            DankDropdown {
+            DDropdown {
                 width: parent.width
                 currentValue: String(root.fanQuiet)
                 options: ["30", "40", "50", "60"]
@@ -129,7 +130,7 @@ FocusScope {
                 font.pixelSize: Theme.fontSizeMedium
                 color: Theme.surfaceText
             }
-            DankDropdown {
+            DDropdown {
                 width: parent.width
                 currentValue: String(root.pollInterval)
                 options: ["2", "4", "6", "10"]
